@@ -2,6 +2,17 @@
 
 All notable changes to OunceMCP. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [semantic versioning](https://semver.org/) with the promises in [proposal 0029](https://github.com/subbusainath/ouncemcp/blob/main/docs/proposals/0029-api-freeze.md).
 
+## 1.0.0rc7 (17 December 2026)
+
+A maintenance release: no change to the library code or its public API since 1.0.0rc4.
+
+The tags `v1.0.0rc5` and `v1.0.0rc6` were pushed but never published: the release workflow refused both because the package version did not match the tag. Version tags are never reused, so the next published version is 1.0.0rc7. There is no 1.0.0rc5 or 1.0.0rc6 on PyPI.
+
+### Changed
+
+- The `docs` extra pins `mkdocs-material` 9.8.2 (was 9.8.1).
+- Development dependencies in `uv.lock` and the GitHub Actions used by CI and the release workflow are updated. The supported FastMCP range is unchanged (`>=4.1.8,<5`); the test suite passes on both 4.1.8 and 4.2.8.
+
 ## 1.0.0rc4 (26 November 2026)
 
 ### Added
