@@ -1613,7 +1613,7 @@ wheels = [
 
 [[package]]
 name = "ouncemcp"
-version = "1.0.0rc4"
+version = "1.0.0rc7"
 source = { editable = "." }
 dependencies = [
     { name = "fastmcp" },
